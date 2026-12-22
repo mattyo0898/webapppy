@@ -1,2 +1,2 @@
-True, True, True, True
-2026-12-22 10:57:18
+True, False, False, False
+2026-12-22 10:57:28
